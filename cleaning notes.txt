@@ -1,0 +1,33 @@
+From: To: Subject: Date:
+CAUTION: This email originated from outside your organization.
+Exercise caution when opening attachments or clicking links, especially from unknown senders.
+This document is approved for public dissemination.
+The document contains no businessproprietary or confidential information.
+Document contents may be reused by the government in developing the AI Action Plan and associated documents without attribution.
+All e-mails to and from this account are for NITRD official use only and subject to certain disclosure requirements.
+If you have received this e-mail in error, we ask that you notify the sender and delete it immediately.
+This electronic communication and any files transmitted with it are intended for the named recipient(s) only and may contain confidential, proprietary or legally privileged information.
+If you have received this message in error, please advise the sender by reply email, and delete this message and any attachments.
+Unauthorized individuals or entities are not permitted access to this information.
+Any dissemination, distribution, disclosure, or copying of this information is unauthorized and strictly prohibited.
+
+
+As of: March 21, 2025 Received: March 15, 2025 Status: Tracking No. m8b-3lqu-d36h Comments Due: March 15, 2025 Submission Type: API
+
+PUBLIC SUBMISSION Docket: NSF_FRDOC_0001
+Recently Posted NSF Rules and Notices. Comment On: NSF_FRDOC_0001-3479 Request for Information: Development of an Artificial Intelligence Action Plan ^Document: NSF_FRDOC_0001-DRAFT-9562 Comment on FR Doc # 2025-02305
+
+^Submitter Information Email: Organization: Brown AI Safety Initiative
+
+General Comment
+
+^Attachments
+^Sent from my iPad
+
+FINAL DRAFT
+remove emails
+'/n' single number '/n'
+^ single number without .
+
+Before cleaning: 332891 sents, 4528607 words
+After cleaning: 178860 sents, 3.827.700 words
